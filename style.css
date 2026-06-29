@@ -1,0 +1,857 @@
+/* =========================================
+   ESTILO GLOBAL & FONTES PREMIUM
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --fundo-principal: #0D0D0D;
+  --fundo-secundario: #121212;
+  --fundo-card: #171717;
+  --fundo-card-claro: #1F1F1F;
+
+  --destaque: #D4AF37;
+  --destaque-claro: #F3E5AB;
+
+  --texto: #F5F5F7;
+  --texto-suave: #A1A1AA;
+  --borda: #2E2E2E;
+
+  --sombra-elegante: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --sombra-hover: 0 16px 38px rgba(0, 0, 0, 0.65);
+  --sombra-dourada: 0 0 25px rgba(212, 175, 55, 0.25);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--fundo-principal);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 35px;
+  color: var(--texto);
+  text-align: left;
+}
+
+
+/* =========================================
+   CLASSES REUTILIZÁVEIS
+   ========================================= */
+.subtitulo {
+  color: var(--destaque);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.link-projeto {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--destaque);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.link-projeto:hover {
+  color: var(--destaque-claro);
+  transform: translateX(4px);
+}
+
+
+/* =========================================
+   CABEÇALHO
+   ========================================= */
+.cabecalho {
+  width: 90%;
+  margin: 20px auto;
+  padding: 14px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: rgba(18, 18, 18, 0.88);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.42);
+  backdrop-filter: blur(12px);
+}
+
+.logo-codigo {
+  color: var(--destaque);
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.menu {
+  display: flex;
+  gap: 28px;
+}
+
+.menu a {
+  color: var(--texto-suave);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: var(--destaque);
+}
+
+.menu a::after {
+  content: "";
+  width: 0;
+  height: 1px;
+  background: var(--destaque);
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  transition: 0.4s ease;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+.btn-contato {
+  padding: 10px 22px;
+  border: 1px solid var(--destaque);
+  border-radius: 6px;
+  background-color: var(--destaque);
+  color: var(--fundo-principal);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.btn-contato:hover {
+  background-color: transparent;
+  color: var(--destaque);
+}
+
+
+/* =========================================
+   SEÇÃO INICIAL
+   ========================================= */
+.secao-inicial {
+  width: 90%;
+  margin: 70px auto 90px;
+  padding: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+
+  background-color: var(--fundo-card);
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  box-shadow: var(--sombra-elegante);
+}
+
+.texto-inicial {
+  flex: 1.4;
+}
+
+.texto-inicial h1 {
+  font-size: 64px;
+  margin-bottom: 15px;
+  color: var(--texto);
+  line-height: 1.1;
+}
+
+.texto-inicial h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 24px;
+  color: var(--texto-suave);
+  letter-spacing: 1px;
+}
+
+.descricao {
+  max-width: 650px;
+  margin-bottom: 22px;
+  font-size: 15px;
+  color: var(--texto-suave);
+  text-align: justify;
+}
+
+.botoes {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.botoes a {
+  padding: 14px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.4s ease;
+}
+
+.btn-principal {
+  background-color: var(--destaque);
+  color: var(--fundo-principal);
+  border: 1px solid var(--destaque);
+}
+
+.btn-secundario {
+  border: 1px solid var(--borda);
+  background-color: transparent;
+  color: var(--texto);
+}
+
+.btn-principal:hover {
+  background-color: transparent;
+  color: var(--destaque);
+  border-color: var(--destaque);
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+}
+
+.btn-secundario:hover {
+  border-color: var(--destaque);
+  color: var(--destaque);
+  transform: translateY(-2px);
+}
+
+.area-visual {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.foto-inicial img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--destaque);
+  padding: 6px;
+  transition: all 0.4s ease;
+}
+
+.foto-inicial img:hover {
+  transform: scale(1.03);
+}
+
+
+/* =========================================
+   CARD DE PROPOSTA
+   ========================================= */
+.card-objetivo {
+  width: 100%;
+  max-width: 380px;
+  padding: 28px;
+
+  background: linear-gradient(180deg, #202020, #171717);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-left: 4px solid var(--destaque);
+  border-radius: 14px;
+
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.card-objetivo .subtitulo {
+  margin-bottom: 12px;
+}
+
+.card-objetivo p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--texto-suave);
+  text-align: justify;
+  font-style: normal;
+}
+
+
+/* =========================================
+   SEÇÕES
+   ========================================= */
+.secao-portfolio,
+.secao-skills,
+.secao-soft-skills,
+.secao-contato {
+  width: 90%;
+  margin: 70px auto;
+  padding: 40px 45px;
+  background-color: var(--fundo-card);
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  box-shadow: var(--sombra-elegante);
+}
+
+
+/* =========================================
+   PROJETOS — AJUSTADO
+   ========================================= */
+.cards-projetos {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.card-projeto {
+  min-height: 100%;
+  padding: 16px;
+
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--fundo-card-claro);
+  border: 1px solid var(--borda);
+  border-radius: 14px;
+
+  transition: all 0.35s ease;
+}
+
+.card-projeto p {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--texto-suave);
+  margin-bottom: 14px;
+  flex-grow: 1;
+  text-align: justify;
+}
+
+.card-projeto.destaque {
+  border-color: rgba(212, 175, 55, 0.38);
+}
+
+.card-projeto:hover {
+  transform: translateY(-5px);
+  border-color: var(--destaque);
+  box-shadow: var(--sombra-hover);
+}
+
+.imagem-projeto {
+  width: 100%;
+  height: 145px;
+  margin-bottom: 16px;
+
+  background-color: var(--fundo-principal);
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.imagem-projeto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.96;
+  transition: 0.3s ease;
+}
+
+.card-projeto:hover .imagem-projeto img {
+  opacity: 1;
+}
+
+.card-projeto h3 {
+  font-size: 21px;
+  margin-bottom: 9px;
+  color: var(--texto);
+  flex-shrink: 0;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: auto;
+  margin-bottom: 8px;
+  flex-shrink: 0;
+}
+
+.card-projeto span {
+  display: inline-block;
+  padding: 5px 10px;
+
+  background-color: rgba(212, 175, 55, 0.08);
+  color: var(--destaque);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  border-radius: 999px;
+
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+
+/* =========================================
+   HARD SKILLS
+   ========================================= */
+.lista-skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.skill {
+  padding: 28px 16px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: linear-gradient(180deg, #202020, #171717);
+  border: 1px solid var(--borda);
+  border-radius: 14px;
+
+  transition: all 0.3s ease;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+  border-color: rgba(212, 175, 55, 0.45);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.skill img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+  transition: 0.3s ease;
+}
+
+.skill:hover img {
+  transform: scale(1.08);
+}
+
+.skill h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.skill p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  color: var(--texto-suave);
+  flex: 1;
+}
+
+
+/* HARD SKILLS — porcentagem centralizada, sem label de nível */
+.nivel-skill {
+  margin-top: 14px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+ 
+.nivel-topo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ 
+/* Esconde o span de label (Intermediário, Básico...) */
+.nivel-topo span {
+  display: none;
+}
+ 
+.nivel-topo strong {
+  color: var(--destaque);
+  font-size: 13px;
+  font-weight: 700;
+  font-family: 'Montserrat', sans-serif;
+}
+ 
+.barra-skill {
+  width: 100%;
+  height: 7px;
+ 
+  background-color: var(--fundo-principal);
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  overflow: hidden;
+}
+ 
+.progresso-skill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #8f7430, var(--destaque-claro));
+}
+ 
+.progresso-skill.html       { width: 50%; }
+.progresso-skill.css        { width: 50%; }
+.progresso-skill.javascript { width: 20%; }
+.progresso-skill.git        { width: 40%; }
+.progresso-skill.figma      { width: 50%; }
+.progresso-skill.react      { width: 20%; }
+.progresso-skill.python     { width: 20%; }
+.progresso-skill.canva {width: 75%;}
+
+/* =========================================
+   SOFT SKILLS
+   ========================================= */
+.lista-soft-skills {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.soft-skill {
+  padding: 30px;
+  background-color: var(--fundo-card-claro);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  transition: all 0.4s ease;
+}
+
+.soft-skill:hover {
+  transform: translateY(-4px);
+  border-color: var(--destaque);
+}
+
+.soft-skill span {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--destaque);
+  font-size: 18px;
+}
+
+.soft-skill h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.soft-skill p {
+  font-size: 14px;
+  color: var(--texto-suave);
+}
+
+
+/* =========================================
+   CONTATO — AJUSTADO
+   ========================================= */
+.area-contato {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.info-contato,
+.formulario-contato {
+  min-height: 100%;
+  padding: 30px;
+
+  background-color: var(--fundo-card-claro);
+  border: 1px solid var(--borda);
+  border-radius: 14px;
+}
+
+.info-contato h3 {
+  font-size: 26px;
+  margin-bottom: 22px;
+  color: var(--texto);
+  border-bottom: 1px solid var(--borda);
+  padding-bottom: 12px;
+}
+
+.info-contato p {
+  background-color: rgba(0, 0, 0, 0.18);
+  border-left: 3px solid var(--destaque);
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  font-size: 14.5px;
+  color: #E2E2E5;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition: 0.3s ease;
+  cursor: default;
+}
+
+.info-contato p:hover {
+  border-left-color: var(--destaque-claro);
+}
+
+.info-contato p strong {
+  color: var(--destaque);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-weight: 700;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.info-contato iframe {
+  width: 100%;
+  height: 220px;
+  margin-top: 22px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  display: block;
+  opacity: 0.9;
+  transition: 0.3s;
+}
+
+.info-contato iframe:hover {
+  opacity: 1;
+}
+
+.formulario-contato {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.formulario-contato label {
+  color: var(--destaque);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.formulario-contato input,
+.formulario-contato textarea {
+  width: 100%;
+  padding: 15px;
+  background-color: var(--fundo-principal);
+  color: var(--texto);
+  border: 1px solid var(--borda);
+  border-radius: 7px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.formulario-contato textarea {
+  height: 130px;
+  resize: none;
+}
+
+.formulario-contato input::placeholder,
+.formulario-contato textarea::placeholder {
+  color: #555555;
+}
+
+.formulario-contato input:focus,
+.formulario-contato textarea:focus {
+  border-color: var(--destaque);
+  background-color: #111111;
+}
+
+.formulario-contato button {
+  margin-top: 8px;
+  padding: 15px;
+  border: 1px solid var(--destaque);
+  border-radius: 7px;
+  background-color: var(--destaque);
+  color: var(--fundo-principal);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.formulario-contato button:hover {
+  background-color: transparent;
+  color: var(--destaque);
+  border-color: var(--destaque);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+#aviso-formulario {
+  font-size: 13px;
+  text-align: center;
+  min-height: 20px;
+}
+
+#aviso-formulario.erro {
+  color: #ef4444;
+}
+
+#aviso-formulario.sucesso {
+  color: var(--destaque);
+}
+
+
+/* =========================================
+   RODAPÉ
+   ========================================= */
+.rodape {
+  width: 90%;
+  margin: 30px auto;
+  padding: 30px 20px;
+  text-align: center;
+  color: var(--texto-suave);
+  border-top: 1px solid var(--borda);
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+   ========================================= */
+@media (max-width: 1500px) {
+  .cards-projetos {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 1350px) {
+  .cards-projetos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 1200px) {
+  .lista-skills {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 1000px) {
+  .area-contato {
+    grid-template-columns: 1fr;
+  }
+
+  .formulario-contato {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 900px) {
+  .cabecalho {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .secao-inicial {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+  }
+
+  .descricao {
+    text-align: justify;
+  }
+
+  .card-objetivo p {
+    text-align: justify;
+  }
+
+  .botoes {
+    justify-content: center;
+  }
+
+  .cards-projetos,
+  .lista-soft-skills {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .texto-inicial h1 {
+    font-size: 42px;
+  }
+
+  .foto-inicial img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .cards-projetos,
+  .lista-soft-skills {
+    grid-template-columns: 1fr;
+  }
+
+  .lista-skills {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .botoes {
+    flex-direction: column;
+  }
+
+  .secao-portfolio,
+  .secao-skills,
+  .secao-soft-skills,
+  .secao-contato,
+  .secao-inicial {
+    width: 92%;
+    padding: 28px;
+  }
+}
