@@ -73,21 +73,61 @@ h2 {
   text-transform: uppercase;
 }
 
-.link-projeto {
-  display: inline-block;
-  margin-top: 8px;
+.link-projeto,
+.link-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 9px 12px;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 6px;
+  background-color: rgba(212, 175, 55, 0.06);
   color: var(--destaque);
   text-decoration: none;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
   transition: 0.3s ease;
 }
 
-.link-projeto:hover {
+.link-projeto:hover,
+.link-social:hover {
   color: var(--destaque-claro);
-  transform: translateX(4px);
+  border-color: var(--destaque);
+  background-color: rgba(212, 175, 55, 0.12);
+  transform: translateY(-2px);
+}
+
+.link-projeto:focus-visible,
+.link-social:focus-visible {
+  outline: 2px solid var(--destaque-claro);
+  outline-offset: 3px;
+}
+
+.links-projeto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.link-projeto {
+  flex: 1 1 auto;
+}
+
+.link-social {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+.icone-social {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  object-fit: contain;
 }
 
 
@@ -401,6 +441,11 @@ h2 {
   opacity: 1;
 }
 
+.imagem-frequencia img {
+  object-fit: contain;
+  object-position: center;
+}
+
 .card-projeto h3 {
   font-size: 21px;
   margin-bottom: 9px;
@@ -490,59 +535,6 @@ h2 {
 }
 
 
-/* HARD SKILLS — porcentagem centralizada, sem label de nível */
-.nivel-skill {
-  margin-top: 14px;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-}
- 
-.nivel-topo {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
- 
-/* Esconde o span de label (Intermediário, Básico...) */
-.nivel-topo span {
-  display: none;
-}
- 
-.nivel-topo strong {
-  color: var(--destaque);
-  font-size: 13px;
-  font-weight: 700;
-  font-family: 'Montserrat', sans-serif;
-}
- 
-.barra-skill {
-  width: 100%;
-  height: 7px;
- 
-  background-color: var(--fundo-principal);
-  border: 1px solid var(--borda);
-  border-radius: 999px;
-  overflow: hidden;
-}
- 
-.progresso-skill {
-  height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #8f7430, var(--destaque-claro));
-}
- 
-.progresso-skill.html       { width: 50%; }
-.progresso-skill.css        { width: 50%; }
-.progresso-skill.javascript { width: 20%; }
-.progresso-skill.git        { width: 40%; }
-.progresso-skill.figma      { width: 50%; }
-.progresso-skill.react      { width: 20%; }
-.progresso-skill.python     { width: 20%; }
-.progresso-skill.canva {width: 75%;}
-
 /* =========================================
    SOFT SKILLS
    ========================================= */
@@ -596,6 +588,7 @@ h2 {
 .info-contato,
 .formulario-contato {
   min-height: 100%;
+  min-width: 0;
   padding: 30px;
 
   background-color: var(--fundo-card-claro);
@@ -612,6 +605,7 @@ h2 {
 }
 
 .info-contato p {
+  overflow-wrap: anywhere;
   background-color: rgba(0, 0, 0, 0.18);
   border-left: 3px solid var(--destaque);
   padding: 14px 18px;
@@ -855,3 +849,40 @@ h2 {
     padding: 28px;
   }
 }
+
+
+/* =========================================
+   PROJETOS — CARTÕES ALINHADOS E COMPACTOS
+   ========================================= */
+
+.cards-projetos {
+  align-items: stretch;
+}
+
+/* Todos os cartões com a mesma altura */
+.card-projeto {
+  min-height: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Descrição sem crescimento artificial */
+.card-projeto > p {
+  flex-grow: 0;
+  margin-bottom: 12px;
+}
+
+/* Tecnologias próximas da descrição */
+.card-projeto .tags {
+  margin-top: 4px;
+  margin-bottom: 12px;
+}
+
+/* Botões alinhados na parte inferior */
+.card-projeto .links-projeto {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
